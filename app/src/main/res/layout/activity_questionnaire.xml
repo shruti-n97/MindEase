@@ -1,0 +1,508 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="40dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+
+            <!-- Title of the Questionnaire -->
+            <TextView
+                android:id="@+id/questionnaire_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start|center"
+                android:text="Stress Questionnaire"
+                android:textColor="@android:color/black"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+            <ImageView
+                android:id="@+id/stresspage_img"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/stresspage_img"
+                android:layout_marginLeft="30dp"/>
+
+        </LinearLayout>
+
+
+    <!-- ScrollView for scrolling questions -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+
+            <!-- First Question -->
+            <TextView
+                android:id="@+id/question_1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginBottom="8dp"
+                android:text="1. How often do you feel overwhelmed?"
+                android:textSize="18sp" />
+
+            <!-- RadioGroup for Question 1 options -->
+            <RadioGroup
+                android:id="@+id/rg_question_1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginLeft="15dp"
+                android:layout_marginBottom="24dp"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/rb_question_1_option_1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rarely" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_1_option_2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sometimes" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_1_option_3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Often" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_1_option_4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Always" />
+            </RadioGroup>
+            <!-- Second Question -->
+            <TextView
+                android:id="@+id/question_2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginBottom="8dp"
+                android:text="2. How frequently do you experience physical symptoms like headaches or fatigue?"
+                android:textSize="18sp" />
+
+            <!-- RadioGroup for Question 2 options -->
+            <RadioGroup
+                android:id="@+id/rg_question_2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginLeft="15dp"
+                android:layout_marginBottom="24dp"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/rb_question_2_option_1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rarely" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_2_option_2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sometimes" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_2_option_3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Often" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_2_option_4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Always" />
+            </RadioGroup>
+
+            <TextView
+                android:id="@+id/question_3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginBottom="8dp"
+                android:text="3.You feel lonely or isolated?"
+                android:textSize="18sp" />
+
+            <!-- RadioGroup for Question 1 options -->
+            <RadioGroup
+                android:id="@+id/rg_question_3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginLeft="15dp"
+                android:layout_marginBottom="24dp"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/rb_question_3_option_1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rarely" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_3_option_2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sometimes" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_3_option_3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Often" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_3_option_4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Always" />
+            </RadioGroup>
+
+            <TextView
+                android:id="@+id/question_4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginBottom="8dp"
+                android:text="4.You feel mentally exhausted?"
+                android:textSize="18sp" />
+
+            <!-- RadioGroup for Question 1 options -->
+            <RadioGroup
+                android:id="@+id/rg_question_4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginLeft="15dp"
+                android:layout_marginBottom="24dp"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/rb_question_4_option_1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rarely" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_4_option_2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sometimes" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_4_option_3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Often" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_4_option_4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Always" />
+            </RadioGroup>
+
+            <TextView
+                android:id="@+id/question_5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginBottom="8dp"
+                android:text="5.Do you have enough time for yourself?"
+                android:textSize="18sp" />
+
+            <!-- RadioGroup for Question 1 options -->
+            <RadioGroup
+                android:id="@+id/rg_question_5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginLeft="15dp"
+                android:layout_marginBottom="24dp"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/rb_question_5_option_1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rarely" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_5_option_2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sometimes" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_5_option_3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Often" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_5_option_4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Always" />
+            </RadioGroup>
+
+            <TextView
+                android:id="@+id/question_6"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginBottom="8dp"
+                android:text="6.Do you have too many decisions to make?"
+                android:textSize="18sp" />
+
+            <!-- RadioGroup for Question 1 options -->
+            <RadioGroup
+                android:id="@+id/rg_question_6"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginLeft="15dp"
+                android:layout_marginBottom="24dp"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/rb_question_6_option_1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rarely" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_6_option_2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sometimes" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_6_option_3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Often" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_6_option_4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Always" />
+            </RadioGroup>
+
+            <TextView
+                android:id="@+id/question_7"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginBottom="8dp"
+                android:text="7.Do you have trouble in relaxing?"
+                android:textSize="18sp" />
+
+            <!-- RadioGroup for Question 1 options -->
+            <RadioGroup
+                android:id="@+id/rg_question_7"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginLeft="15dp"
+                android:layout_marginBottom="24dp"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/rb_question_7_option_1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rarely" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_7_option_2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sometimes" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_7_option_3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Often" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_7_option_4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Always" />
+            </RadioGroup>
+
+            <TextView
+                android:id="@+id/question_8"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginBottom="8dp"
+                android:text="8.Do you enjoy yourself?"
+                android:textSize="18sp" />
+
+            <!-- RadioGroup for Question 1 options -->
+            <RadioGroup
+                android:id="@+id/rg_question_8"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginLeft="15dp"
+                android:layout_marginBottom="24dp"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/rb_question_8_option_1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rarely" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_8_option_2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sometimes" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_8_option_3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Often" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_8_option_4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Always" />
+            </RadioGroup>
+
+            <TextView
+                android:id="@+id/question_9"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginBottom="8dp"
+                android:text="9.Do you feel discouraged?"
+                android:textSize="18sp" />
+
+            <!-- RadioGroup for Question 1 options -->
+            <RadioGroup
+                android:id="@+id/rg_question_9"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginLeft="15dp"
+                android:layout_marginBottom="24dp"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/rb_question_9_option_1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rarely" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_9_option_2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sometimes" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_9_option_3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Often" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_9_option_4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Always" />
+            </RadioGroup>
+
+
+            <TextView
+                android:id="@+id/question_10"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginBottom="8dp"
+                android:text="10.Are you full of energy?"
+                android:textSize="18sp" />
+
+            <!-- RadioGroup for Question 1 options -->
+            <RadioGroup
+                android:id="@+id/rg_question_10"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginLeft="15dp"
+                android:layout_marginBottom="24dp"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/rb_question_10_option_1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rarely" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_10_option_2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sometimes" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_10_option_3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Often" />
+
+                <RadioButton
+                    android:id="@+id/rb_question_10_option_4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Always" />
+            </RadioGroup>
+
+            <!-- Submit Button -->
+            <Button
+                android:id="@+id/btn_submit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:width="110dp"
+                android:height="60dp"
+                android:padding="5dp"
+                android:layout_marginBottom="20dp"
+                android:text="Submit"
+                android:textSize="20sp" />
+
+
+        </LinearLayout>
+
+
+    </ScrollView>
+
+</LinearLayout>
